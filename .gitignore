@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+.next/
+out/
+build/
+
+# test / coverage
+coverage/
+playwright-report/
+test-results/
+
+# turbo / caches
+.turbo/
+
+# env
+.env
+.env.*
+!.env.example
+
+# misc
+*.log
+.DS_Store
+*.tsbuildinfo
